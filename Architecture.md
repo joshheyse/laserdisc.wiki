@@ -91,10 +91,3 @@ laserdisc uses a pure timing model — no flaky wait-for polling:
 4. MP4 output uses H.264 with yuv420p pixel format for compatibility
 5. WebM output uses VP9
 
-## Future: Additional Input Drivers
-
-The architecture is designed for swappable input drivers:
-
-- **KittyDriver** (current): `kitty @ send-text` — direct kitty remote control
-- **TmuxDriver** (planned): `tmux send-keys` — for tmux-hosted apps
-- **NvimDriver** (planned): `nvim_input` / `nvim_feedkeys` via RPC — for neovim plugins
